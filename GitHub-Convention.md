@@ -19,7 +19,7 @@
 
 ### Reference
 
-[[Git Flow VS Github Flow](https://velog.io/@gmlstjq123/Git-Flow-VS-Github-Flow)](https://velog.io/@gmlstjq123/Git-Flow-VS-Github-Flow)
+[Git Flow VS Github Flow](https://velog.io/@gmlstjq123/Git-Flow-VS-Github-Flow)
 
 ---
 
