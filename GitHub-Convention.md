@@ -47,7 +47,7 @@
 
 ### Reference
 
-https://gist.github.com/stephenparish/9941e89d80e2bc58a153
+[AngularJS commit conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 
 ---
 
@@ -120,4 +120,4 @@ https://gist.github.com/stephenparish/9941e89d80e2bc58a153
 
 ### Reference
 
-https://yeoonjae.tistory.com/entry/Project-Github-PR-merge-%EC%8B%9C-issue-%EC%9E%90%EB%8F%99-close-%EB%B0%A9%EB%B2%95
+[[Project] Github PR->merge 시 issue 자동 close 방법](https://yeoonjae.tistory.com/entry/Project-Github-PR-merge-%EC%8B%9C-issue-%EC%9E%90%EB%8F%99-close-%EB%B0%A9%EB%B2%95)
