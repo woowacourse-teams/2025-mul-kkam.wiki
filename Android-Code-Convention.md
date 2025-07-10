@@ -2,29 +2,29 @@
 
 ```kotlin
 data
-	ㄴremote
-		ㄴservice
-		ㄴmodel
-	ㄴlocal
+    ㄴremote
+        ㄴservice
+        ㄴmodel
+    ㄴlocal
 
 ui
-	ㄴbinding
-		ㄴBindingActivity.kt
-	ㄴmovie
-		ㄴadapter
-			ㄴMovieAdapter.kt
-			ㄴMovieDiffUitl.kt
-			ㄴMovieViewHolder.kt
-			ㄴAdvertisementViewHolder.kt
-		ㄴMovieActivity.kt
-		ㄴMovieViewModel.kt
+    ㄴbinding
+    	ㄴBindingActivity.kt
+    ㄴmovie
+    	ㄴadapter
+    		ㄴMovieAdapter.kt
+    		ㄴMovieDiffUitl.kt
+    		ㄴMovieViewHolder.kt
+    		ㄴAdvertisementViewHolder.kt
+    	ㄴMovieActivity.kt
+    	ㄴMovieViewModel.kt
 
 di
-	ㄴNetworkInjection.kt
-	ㄴDatabaseInjection.kt
+    ㄴNetworkInjection.kt
+    ㄴDatabaseInjection.kt
 
 util
-	ㄴStringExtensions.kt
+    ㄴStringExtensions.kt
 ```
 
 ## Factory Method
@@ -38,12 +38,12 @@ fun newIntent(context: Context): Intent = Intent(context, CartActivity::class.ja
 
 ```kotlin
 fun newIntent(
-		context: Context,
-		productId: Long,
+    context: Context,
+    productId: Long,
 ): Intent =
-		Intent(context, ProductDetailActivity::class.java).apply {
-				putExtra(KEY_PRODUCT_ID, productId)
-		}
+    Intent(context, ProductDetailActivity::class.java).apply {
+        putExtra(KEY_PRODUCT_ID, productId)
+    }
 ```
 
 ## Util
@@ -138,11 +138,11 @@ private const val DEFAULT_PRODUCT_COUNT: Long = 1L
 
 ```kotlin
 val totalPrice: Int
-	get() = a + b
+    get() = a + b
 
 fun getTotalPrice(): Int {
-	if (a < b) return a + b
-	else return a - b
+    if (a < b) return a + b
+    else return a - b
 }
 ```
 
@@ -268,19 +268,19 @@ https://github.com/PRNDcompany/android-style-guide/blob/main/Resource.md
 ```kotlin
 @Test
 fun `상품 선택 시 선택된 상품에 추가된다`() {
-		// given
-		val cartProduct =
-			viewModel.products
-				.getOrAwaitValue()
-				.first()
-				.cartProduct
+    // given
+    val cartProduct =
+        viewModel.products
+	    .getOrAwaitValue()
+            .first()
+            .cartProduct
 	
-		// when
-		viewModel.onSelectItem(cartProduct)
-		val actual = viewModel.selectedProducts
+    // when
+    viewModel.onSelectItem(cartProduct)
+    val actual = viewModel.selectedProducts
 	
-		// then
-		actual.contains(cartProduct)
+    // then
+    actual.contains(cartProduct)
 }
 ```
 
