@@ -1,15 +1,27 @@
-- Retrofit
-    - 복잡한 HTTP API 요청을 쉽고 간결하게 만들기 위함
-- OkHttp
-    - API 요청 시 Interceptor를 편리하게 처리하기 위함
-- Serializable
-    - 네트워크 데이터의 직렬화를 위함
-    - nullable 타입의 안정성을 보장해 주기 때문
-- JUnit5
-    - 수업에서 학습한 테스트 코드 작성을 실습하기 위함
-    - 단위 테스트를 JUnit의 함수를 활용해 더 용이하게 진행하기 위함
-- Espresso
-    - UI 테스트 자동화를 통해 사용자 인터랙션을 시뮬레이션하기 위함
-- MockK
-    - Kotlin과의 높은 호환성으로 Kotlin의 특징을 활용할 수 있음
-    - 짧은 데드라인 업무 속 테스트 구성에서 의존성 객체를 쉽게 대체하기 위해 사용
+# 📦 기술 스택 개요 (Tech Stack Overview)
+
+## ✅ Retrofit
+- 복잡한 HTTP API 요청을 간결하고 직관적으로 처리하기 위해 사용
+- @GET , @POST 등의 Annotation 기반으로 API 호출을 구성할 수 있음
+
+## ✅ OkHttp
+- Retrofit 내부에서 동작하는 HTTP 클라이언트 라이브러리
+- Interceptor를 활용하여 로그 출력, 헤더 추가, 인증 처리 등을 효율적으로 처리 가능
+
+## ✅ Serializable
+- 네트워크 전송 및 저장을 위한 객체 직렬화에 사용
+- Kotlin의 nullable 타입도 안전하게 직렬화 가능하여 데이터 손실을 방지함
+
+## ✅ JUnit 5
+- 단위 테스트를 위해 사용되는 테스트 프레임워크
+- 테스트 수업에서 학습한 내용을 기반으로 실습 진행
+- 다양한 Assertion과 테스트 생명주기 기능으로 효율적인 테스트 가능
+
+## ✅ Espresso
+- Android UI 테스트 자동화를 위한 테스트 프레임워크
+- 사용자 인터랙션(버튼 클릭, 텍스트 입력 등)을 시뮬레이션하여 UI 안정성 확보
+
+## ✅ MockK
+- Kotlin 전용 Mocking 라이브러리
+- Kotlin의 코루틴, 확장 함수, object mocking 등에 최적화되어 있음
+- 빠른 테스트 구성과 의존성 대체가 가능하여 단기 프로젝트나 데드라인 업무에 효과적
