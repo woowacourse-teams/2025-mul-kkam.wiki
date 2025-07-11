@@ -22,4 +22,6 @@
 
 [💻 Backend Technical Stacks](https://github.com/woowacourse-teams/2025-seul-seul/wiki/Backend-Technical-Stacks)
 
+[💯 Backend Review Convention](https://github.com/woowacourse-teams/2025-seul-seul/wiki/Backend-Review-Convention)
+
 ---
