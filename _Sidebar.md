@@ -17,5 +17,5 @@
 # 📘 Backend
 
 [👨‍💻 Backend Code Convention](https://github.com/woowacourse-teams/2025-seul-seul/wiki/Backend-Code-Convention)
-
+[💻 Backend Technical Stacks](https://github.com/woowacourse-teams/2025-seul-seul/wiki/Tech-Stack)
 ---
