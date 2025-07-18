@@ -2,17 +2,17 @@
 <h1><strong>1. 패키지 구조</strong></h1>
 <h2><strong>1.1. CQRS with 도메인</strong></h2>
 <pre><code>.
-├── command
-│   ├── post
-│   │   ├── controller
-│   │   ├── dto
-│   │   ├── repository
-│   │   └── service
-│   └── user
-│       ├── controller
-│       ├── dto
-│       ├── repository
-│       └── service
+
+├── post
+│   ├── controller
+│   ├── dto
+│   ├── repository
+│   └── service
+└── user
+│   ├── controller
+│   ├── dto
+│   ├── repository
+│   └── service
 ├── common
 │   ├── config
 │   ├── entity
@@ -20,17 +20,7 @@
 │   ├── infrastructure
 │   ├── log
 │   └── utils
-└── query
-    ├── post
-    │   ├── controller
-    │   ├── dto
-    │   ├── repository
-    │   └── service
-    └── user
-        ├── controller
-        ├── dto
-        ├── repository
-        └── service
+
 </code></pre>
 <hr>
 <h1><strong>2. 테스트 코드</strong></h1>
