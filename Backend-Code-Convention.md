@@ -1,6 +1,6 @@
 <hr>
 <h1><strong>1. 패키지 구조</strong></h1>
-<h2><strong>1.1. CQRS with 도메인</strong></h2>
+<h2><strong>1.1. 도메인 패키지</strong></h2>
 <pre><code>.
 
 ├── post
