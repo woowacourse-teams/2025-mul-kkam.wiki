@@ -1,4 +1,4 @@
-# 📙 SeulSeul
+# 📙 MulKkam
 
 [🔍 Service Introduction](https://github.com/woowacourse-teams/2025-seul-seul/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85)
 
