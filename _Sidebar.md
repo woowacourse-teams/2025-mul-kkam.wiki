@@ -18,6 +18,7 @@
 
 [🔱 Android Test Strategy](https://github.com/woowacourse-teams/2025-mul-kkam/wiki/Android-Test-Strategy)
 
+[📄 Android Logging Strategy](https://github.com/woowacourse-teams/2025-mul-kkam/wiki/Android-Logging-Strategy)
 
 # 📘 Backend
 
