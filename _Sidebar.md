@@ -16,7 +16,8 @@
 
 [💻 Android Technical Stacks](https://github.com/woowacourse-teams/2025-seul-seul/wiki/Android-Technical-Stacks)
 
-[🔱 Android Test Strategy] (https://github.com/woowacourse-teams/2025-mul-kkam/wiki/Android-Test-Strategy)
+[🔱 Android Test Strategy](https://github.com/woowacourse-teams/2025-mul-kkam/wiki/Android-Test-Strategy)
+
 
 # 📘 Backend
 
