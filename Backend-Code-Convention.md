@@ -113,28 +113,31 @@ ex) PostRegisterRequest |  
 <ul>
 <li>1 : 1 매핑</li>
 </ul>
-<hr>
-<h1><strong>9. 코드 스타일</strong></h1>
-<ul>
-<li>클래스 선언 전 공백 한 줄</li>
-<li>메서드 정의 파라미터 2개 이상 시 개행</li>
+
+# 9. 코드 스타일
+
+- 클래스 선언 전 공백 한 줄
+- 메서드 정의 파라미터 2개 이상 시 개행
     - **메서드 호출에서는 적용하지 않는다.**
-<li>메서드 라인 수 제한 없음 (개행 규칙 우선)</li>
-</ul>
+- 메서드 라인 수 제한 없음 (개행 규칙 우선)
+
 <hr>
-<h1><strong>10. 검증 위치</strong></h1>
-<ul>
-<li>개발 시점에 협의</li>
-</ul>
+
+# 10. 검증 위치
+
+> 개발 시점에 협의
+
 <hr>
-<h1><strong>11. import</strong></h1>
-<h2><strong>11.1. 와일드카드</strong></h2>
-<ul>
-<li>금지</li>
-<li>IntelliJ 코드 컨벤션 적용</li>
-</ul>
+
+# 11. import
+## 11.1. 와일드카드
+
+- 금지
+- IntelliJ 코드 컨벤션 적용
+
 <hr>
-<h1><strong>12. 클래스·메서드 명명</strong></h1>
+
+# 12. 클래스·메서드 명명
 
 동작 | 메서드명
 -- | --
@@ -144,30 +147,28 @@ ex) PostRegisterRequest |  
 삭제 | delete·remove
 
 <hr>
-<h1>13. 기타</h1>
-<h2><strong>13.1. final 선언</strong></h2>
-<ul>
-<li>사용하지 않음</li>
-</ul>
-<h2><strong>13.2. 정적 팩토리 메서드</strong></h2>
-<ul>
-<li>사용하지 않음</li>
-<li>도메인·DTO 생성 시 new 연산자 사용</li>
-</ul>
-<h2><strong>13.3. VO 사용</strong></h2>
-<ul>
-<li>미사용 → 필요 시 도입</li>
-</ul>
-<h2><strong>13.4. 상수</strong></h2>
-<ul>
-<li>대문자 + _</li>
-</ul>
-<h2><strong>13.5. 접근자·메서드 정렬</strong></h2>
-<ol>
-<li>public</li>
-<li>protected</li>
-<li>private</li>
-</ol>
-<p>호출 순서를 따라 배치.</p>
-<hr>
-<!-- notionvc: 70b110ca-a380-45cd-8cc8-3d7ef4634d97 -->
+# 13. 기타</h1>
+## 13.1. final 선언
+
+사용하지 않음
+
+## 13.2. 정적 팩토리 메서드
+
+사용하지 않음
+- 도메인·DTO 생성 시 new 연산자 사용
+
+## 13.3. VO 사용
+
+검증이 필요한 도메인에 대해서 적용
+
+## 13.4. 상수
+
+- 대문자 + _
+
+## 13.5. 접근자·메서드 정렬
+
+- public
+- protected
+- private
+
+호출 순서를 따라 배치
