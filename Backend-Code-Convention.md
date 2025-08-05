@@ -146,8 +146,8 @@ ex) PostRegisterRequest |  
 수정 | update(전체, PUT) / modify(일부, PATCH)
 삭제 | delete·remove
 
-<hr>
-# 13. 기타</h1>
+
+# 13. 기타
 ## 13.1. final 선언
 
 사용하지 않음
