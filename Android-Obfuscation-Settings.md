@@ -39,11 +39,6 @@ Proguard | ✅ 채택 | - 안정성과 성숙도가 높음
 <li><strong>코틀린 메타데이터</strong>: 코틀린 특화 기능들의 정상 동작</li>
 <li><strong>크래시 분석</strong>: Crashlytics 등에서 의미있는 스택트레이스 제공</li>
 </ul>
-<p><strong>조정 시점</strong>:</p>
-<ul>
-<li>극단적인 APK 크기 최적화가 필요한 경우에만 <code>SourceFile</code>, <code>LineNumberTable</code> 제거 고려</li>
-<li>단, 이 경우 크래시 로그 분석이 어려워지므로 <strong>권장하지 않음</strong></li>
-</ul>
 <h3>설정 2: 카카오 SDK 모델 보호</h3>
 <pre><code>-keep class com.kakao.sdk.**.model.* { ; }
 </code></pre>
