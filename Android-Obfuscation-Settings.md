@@ -54,11 +54,6 @@ Proguard | ✅ 채택 | - 안정성과 성숙도가 높음
 <li><strong>SDK 내부 로직</strong>: 리플렉션을 통한 필드 접근 가능성</li>
 <li><strong>데이터 무결성</strong>: 필드명 변경으로 인한 데이터 손실 방지</li>
 </ul>
-<p><strong>조정 시점</strong>:</p>
-<ul>
-<li>카카오 SDK 메이저 업데이트 시 패키지 경로 변경 반영</li>
-<li>카카오 로그인 기능 미사용 시 해당 규칙 제거 가능</li>
-</ul>
 <h3>설정 3: WorkManager 호환성</h3>
 <pre><code>-keepnames class * extends androidx.work.ListenableWorker
 </code></pre>
@@ -73,11 +68,6 @@ Proguard | ✅ 채택 | - 안정성과 성숙도가 높음
 <li><strong>작업 복원</strong>: 앱 재시작/시스템 리부팅 후 대기 중인 작업 복원</li>
 <li><strong>데이터베이스 참조</strong>: WorkManager가 작업 정보를 DB에 클래스명으로 저장</li>
 <li><strong>리플렉션 생성</strong>: 저장된 클래스명으로 Worker 인스턴스 동적 생성</li>
-</ul>
-<p><strong>조정 시점</strong>:</p>
-<ul>
-<li>커스텀 WorkerFactory 사용 시 생략 가능 (권장하지 않음)</li>
-<li>기본 팩토리 사용 시 <strong>필수 유지</strong></li>
 </ul>
 <h3>설정 4: Kotlinx Serialization 보호</h3>
 <pre><code>-keepclassmembers class **$$serializer { *; }
@@ -94,11 +84,6 @@ Proguard | ✅ 채택 | - 안정성과 성숙도가 높음
 <li><strong>코드 생성</strong>: <code>@Serializable</code> 애노테이션으로 자동 생성된 직렬화기</li>
 <li><strong>경계 케이스</strong>: 폴리모픽 직렬화, 커스텀 컨텍스트 등 복잡한 케이스 대응</li>
 <li><strong>안전 쿠션</strong>: 라이브러리 consumer-rules의 누락 부분 보완</li>
-</ul>
-<p><strong>조정 시점</strong>:</p>
-<ul>
-<li>릴리스 테스트에서 직렬화 문제가 없다면 제거 시도 가능</li>
-<li>직렬화 오류 발생 시 유지하거나 더 세분화된 규칙으로 교체</li>
 </ul>
 <h3>설정 5: 로그 최적화</h3>
 <pre><code>-assumenosideeffects class timber.log.Timber {
@@ -121,12 +106,6 @@ Proguard | ✅ 채택 | - 안정성과 성숙도가 높음
 <li><strong>DEX 크기 감소</strong>: 로그 관련 문자열과 호출 코드 제거</li>
 <li><strong>런타임 성능</strong>: 로그 처리 오버헤드 완전 제거</li>
 <li><strong>보안 강화</strong>: 민감한 로그 정보 노출 방지</li>
-</ul>
-<p><strong>주의사항 및 조정</strong>:</p>
-<ul>
-<li><strong>에러 로깅 필요 시</strong>: 릴리스에서도 에러 로그가 필요하다면 <code>e()</code> 제외</li>
-<li><strong>크래시 분석 도구</strong>: Crashlytics 등과 Timber 연동 시 해당 로그 레벨 보존</li>
-<li><strong>빌드 변형 분리</strong>: 디버그 빌드에서는 이 규칙 미적용</li>
 </ul>
 <pre><code>// build.gradle 예시
 android {
